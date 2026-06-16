@@ -231,5 +231,4 @@ Persistent WebSocket connections via Socket.io ensure battery health, task queue
  
 ## 🔗 Links
  
-- **GitHub:** https://github.com/sudharshini-dev/warehouse-robot-task-scheduler
-- **Live Demo:** https://vercel.com/sudharshini-devs-projects/warehouse-robot-task-scheduler
+- **GitHub:** https://github.com/Himsaarla/CFAI/tree/main
